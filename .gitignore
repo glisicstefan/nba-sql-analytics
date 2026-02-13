@@ -1,0 +1,28 @@
+# ============================================
+# NBA SQL Analytics - .gitignore
+# ============================================
+
+# Database files (large binary files)
+*.sqlite
+*.sqlite3
+*.db
+
+# CSV data files (can be large)
+data/*.csv
+
+# VS Code settings (personal preferences)
+.vscode/
+*.code-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# SQLTools connection files (may contain sensitive info)
+.vscode/settings.json
+
+# Temporary files
+*.tmp
+*.temp
+*.log
